@@ -32,6 +32,24 @@
 
 /* ESTILOS GENERALES */
 
+#botonSubir{
+    text-align: center;
+    font-size: larger;
+    width: 70px;
+    height: 70px;
+    background-color: #222 !important;
+    color: white;
+    position: fixed;
+    bottom: 80px;
+    right: 40px;
+    padding: 10px;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    display: none;
+    /* Oculto por defecto, en el script le cambio el display luego y lo pongo visible*/
+}
+
 h1,h2,h3,h4,h5{
     font-family: "Alfa Slab One";
     letter-spacing: 2px;
@@ -1162,9 +1180,6 @@ circle {
         display: none !important;
      }
 }
-
-
-
 
 /* FIN MEDIA QUERIES PARA PERFIL */
 

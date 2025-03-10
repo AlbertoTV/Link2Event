@@ -88,7 +88,7 @@
     </div>
 
     <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.0/dist/js/bootstrap.min.js"></script>
+    <script src="{{ asset('js/subirBoton.js') }}" defer></script>
 
     <script>
         document.addEventListener('DOMContentLoaded', function () {
@@ -123,13 +123,13 @@
                                     // Si ya no quedan tarjetas, mostrar mensaje
                                     if (document.querySelectorAll('.col-md-6').length === 0) {
                                         document.querySelector('.card-body').innerHTML = `
-                                            <div class="alert alert-info">
-                                                No tienes eventos favoritos guardados. ¡Explora los eventos disponibles y guarda tus favoritos!
-                                            </div>
-                                            <div class="text-center w-100">
-                                                <a href="{{ route('eventos') }}" class="btn btn-primary btn-loginBis btn-modal mt-3">Ver eventos disponibles</a>
-                                            </div>
-                                        `;
+                                                <div class="alert alert-info">
+                                                    No tienes eventos favoritos guardados. ¡Explora los eventos disponibles y guarda tus favoritos!
+                                                </div>
+                                                <div class="text-center w-100">
+                                                    <a href="{{ route('eventos') }}" class="btn btn-primary btn-loginBis btn-modal mt-3">Ver eventos disponibles</a>
+                                                </div>
+                                            `;
                                     }
 
                                     // Cerrar el modal
@@ -150,4 +150,5 @@
             });
         });
     </script>
+    <button id="botonSubir"><i class="bi bi-arrow-up"></i></button>
 @endsection

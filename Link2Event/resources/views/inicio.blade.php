@@ -7,6 +7,7 @@
 @section('contenido')
     <script src="{{ asset('js/scriptAPIInicio.js') }}" defer></script>
     <script src="{{ asset('js/claseNotificaciones.js') }}" defer></script>
+    <script src="{{ asset('js/subirBoton.js') }}" defer></script>
 
     @if(session('success'))
         <script>
@@ -28,13 +29,14 @@
             <div class="col-xl-5 col-lg-5 ms-auto d-flex flex-end">
                 <div class="row">
                     <div class="col-12 mb-5" id="columnaMusica">
-                        
+
                     </div>
                     <div class="col-12" id="columnaArte">
-                        
+
                     </div>
                 </div>
             </div>
         </div>
     </div>
+    <button id="botonSubir"><i class="bi bi-arrow-up"></i></button>
 @endsection

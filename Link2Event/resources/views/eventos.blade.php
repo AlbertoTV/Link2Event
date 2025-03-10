@@ -63,7 +63,7 @@
                         <!-- Contenedor de Resultados -->
                         <div class="container mt-4">
                             <div id="results-container" class="row justify-content-center">
-                                
+
                             </div>
                         </div>
                     </div>
@@ -72,9 +72,9 @@
         </div>
     </div>
 
-
+    <button id="botonSubir"><i class="bi bi-arrow-up"></i></button>
     <script src="{{ asset('js/concierto.js') }}"></script>
     <script src="{{ asset('js/validarFiltros.js') }}"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="{{ asset('js/subirBoton.js') }}"></script>
 
 @endsection
